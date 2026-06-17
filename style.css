@@ -389,6 +389,11 @@ img {
     color: #ffffff;
 }
 
+.mobile-btn.email-btn {
+    background: var(--grad-water);
+    color: #ffffff;
+}
+
 /* ==========================================================================
    Hero Section
    ========================================================================== */
@@ -1091,6 +1096,8 @@ img {
     color: var(--text-primary);
     font-family: var(--font-body);
     font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
     transition: var(--transition-smooth);
 }
 
@@ -1114,7 +1121,7 @@ img {
     border-top: 1px solid rgba(255, 255, 255, 0.08);
     padding-top: 24px;
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 24px;
 }
 
@@ -1529,6 +1536,23 @@ body.gsap-active .hero-visual {
     .contact-grid {
         grid-template-columns: 1fr;
     }
+    
+    /* Responsive overrides for GSAP reveal initial offsets to prevent right side overflow/clipping on tablet/mobile */
+    body.gsap-active .scroll-reveal-left {
+        opacity: 0;
+        transform: translateY(35px) translateX(0);
+    }
+    body.gsap-active .scroll-reveal-right {
+        opacity: 0;
+        transform: translateY(35px) translateX(0);
+    }
+    
+    .contact-form-container,
+    .contact-details-container {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
     .footer-top {
         grid-template-columns: 1fr;
         gap: 32px;
@@ -1600,9 +1624,15 @@ body.gsap-active .hero-visual {
     
     .contact-form-container {
         padding: 24px;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
     }
     .details-card {
         padding: 24px;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
     }
     
     .quick-contact {

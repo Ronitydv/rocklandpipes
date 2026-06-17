@@ -117,6 +117,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 },
                 opacity: 1,
                 x: 0,
+                y: 0,
                 duration: 1.2,
                 ease: 'power3.out'
             });
@@ -128,6 +129,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 },
                 opacity: 1,
                 x: 0,
+                y: 0,
                 duration: 1.2,
                 ease: 'power3.out'
             });
@@ -178,6 +180,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 },
                 opacity: 1,
                 x: 0,
+                y: 0,
                 duration: 1.0,
                 ease: 'power3.out'
             });
@@ -189,6 +192,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 },
                 opacity: 1,
                 x: 0,
+                y: 0,
                 duration: 1.0,
                 ease: 'power3.out'
             });
