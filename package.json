@@ -1,0 +1,22 @@
+{
+  "name": "rocklandpipes",
+  "version": "1.0.0",
+  "description": "Rockland Pipes - Premium HDPE Pipes by Suraj Pipe Udyog",
+  "main": "app.js",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static HTML project - no build step required'",
+    "lint": "echo 'No linter configured'"
+  },
+  "keywords": [
+    "hdpe",
+    "pipes",
+    "rockland",
+    "manufacturing"
+  ],
+  "author": "Suraj Pipe Udyog",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
